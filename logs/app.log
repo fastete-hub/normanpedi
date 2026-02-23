@@ -1,0 +1,10 @@
+2026-02-23 14:33:05,083 | INFO | podoscopio | Logger inicializado
+2026-02-23 14:33:05,147 | INFO | podoscopio | Backup inicial creado: backups\podoscopio_20260223_143305.db
+2026-02-23 14:33:41,807 | INFO | podoscopio | Paciente registrado: id=1 nombre=Fede
+2026-02-23 14:34:31,857 | INFO | podoscopio | Escaneo exitoso: pie izq en 1 intento(s), pie der en 1 intento(s)
+2026-02-23 14:35:32,229 | INFO | podoscopio | Limpieza manual de temporales: 2 eliminados
+2026-02-23 14:48:38,422 | INFO | podoscopio | Backup de cierre creado: backups\podoscopio_20260223_144838.db
+2026-02-23 14:49:42,578 | INFO | podoscopio | Logger inicializado
+2026-02-23 14:49:42,618 | INFO | podoscopio | Backup inicial creado: backups\podoscopio_20260223_144942.db
+2026-02-23 14:49:48,725 | INFO | podoscopio | Limpieza manual de temporales: 0 eliminados
+2026-02-23 14:49:51,323 | INFO | podoscopio | Backup de cierre creado: backups\podoscopio_20260223_144951.db
